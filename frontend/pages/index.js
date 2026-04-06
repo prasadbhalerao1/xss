@@ -37,6 +37,7 @@ export default function LoginPage() {
   return (
     <div className="container">
       <h1>Vulnerable Notes App</h1>
+      <p className="subtitle">Intentionally insecure demo app for local security practice.</p>
       <nav>
         <Link href="/">Login</Link>
         <Link href="/register">Register</Link>

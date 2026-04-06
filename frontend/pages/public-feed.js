@@ -33,20 +33,30 @@ export default function PublicFeedPage() {
   return (
     <div className="container">
       <h1>Public Feed</h1>
+      <p className="subtitle">Public notes and comments render raw HTML content.</p>
       <nav>
         <Link href="/">Login</Link>
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/create-note">Create Note</Link>
       </nav>
 
+      {notes.length === 0 ? <p className="muted">No public notes yet.</p> : null}
+
       {notes.map((note) => (
         <div key={note._id} className="note-card">
           <h3>{String(note.title || '')}</h3>
-          <div dangerouslySetInnerHTML={{ __html: String(note.content || '') }} />
+          <div
+            className="note-content"
+            dangerouslySetInnerHTML={{ __html: String(note.content || '') }}
+          />
 
           <h4>Comments</h4>
           {(note.comments || []).map((comment, i) => (
-            <div key={i} dangerouslySetInnerHTML={{ __html: String(comment.body || '') }} />
+            <div
+              key={i}
+              className="note-content"
+              dangerouslySetInnerHTML={{ __html: String(comment.body || '') }}
+            />
           ))}
 
           <textarea

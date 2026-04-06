@@ -32,6 +32,7 @@ export default function DashboardPage() {
   return (
     <div className="container">
       <h1>Dashboard</h1>
+      <p className="subtitle">All notes are visible here without proper access control.</p>
       <nav>
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/create-note">Create Note</Link>
@@ -49,11 +50,18 @@ export default function DashboardPage() {
         <button type="submit">Search</button>
       </form>
 
+      {notes.length === 0 ? <p className="muted">No notes found.</p> : null}
+
       {notes.map((note) => (
         <div key={note._id} className="note-card">
           <h3>{String(note.title || '')}</h3>
-          <div dangerouslySetInnerHTML={{ __html: String(note.content || '') }} />
-          <button onClick={() => onDelete(note._id)}>Delete Note</button>
+          <div
+            className="note-content"
+            dangerouslySetInnerHTML={{ __html: String(note.content || '') }}
+          />
+          <button className="btn-danger" onClick={() => onDelete(note._id)}>
+            Delete Note
+          </button>
         </div>
       ))}
     </div>

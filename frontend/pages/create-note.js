@@ -26,6 +26,7 @@ export default function CreateNotePage() {
   return (
     <div className="container">
       <h1>Create Note</h1>
+      <p className="subtitle">Raw HTML is allowed and rendered unsafely in other views.</p>
       <nav>
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/public-feed">Public Feed</Link>
@@ -44,7 +45,7 @@ export default function CreateNotePage() {
           onChange={(e) => setContent(e.target.value)}
         />
 
-        <label>
+        <label className="checkbox-row">
           <input
             type="checkbox"
             checked={isPublic}

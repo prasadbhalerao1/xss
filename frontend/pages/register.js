@@ -34,6 +34,7 @@ export default function RegisterPage() {
   return (
     <div className="container">
       <h1>Register</h1>
+      <p className="subtitle">Create an account with intentionally weak security settings.</p>
       <nav>
         <Link href="/">Login</Link>
         <Link href="/register">Register</Link>

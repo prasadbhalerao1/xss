@@ -2,6 +2,9 @@
 
 > WARNING: This project is intentionally insecure and must only be used in local lab environments or private testing setups.
 
+## Student Guide
+For a full step-by-step lab manual, see STUDENT_GUIDE.md.
+
 ## Disclaimer
 This application intentionally contains severe security vulnerabilities for ethical hacking practice.
 Do not use this project in production.

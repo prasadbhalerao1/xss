@@ -17,6 +17,7 @@ export default function ProfilePage() {
   return (
     <div className="container">
       <h1>Profile</h1>
+      <p className="subtitle">Profile and notes are fetched without strong access checks.</p>
       <nav>
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/public-feed">Public Feed</Link>
@@ -28,7 +29,10 @@ export default function ProfilePage() {
       {(profile?.notes || []).map((note) => (
         <div key={note._id} className="note-card">
           <h4>{String(note.title || '')}</h4>
-          <div dangerouslySetInnerHTML={{ __html: String(note.content || '') }} />
+          <div
+            className="note-content"
+            dangerouslySetInnerHTML={{ __html: String(note.content || '') }}
+          />
         </div>
       ))}
     </div>

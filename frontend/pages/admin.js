@@ -15,6 +15,7 @@ export default function AdminPage() {
   return (
     <div className="container">
       <h1>Admin Panel (Unprotected)</h1>
+      <p className="subtitle">This page exposes all records without authentication.</p>
       <nav>
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/public-feed">Public Feed</Link>
