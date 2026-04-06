@@ -1,0 +1,49 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+input,
+textarea,
+button {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+button {
+  width: auto;
+  cursor: pointer;
+}
+
+.note-card {
+  border: 1px solid #ddd;
+  background: #fff;
+  padding: 10px;
+  margin-bottom: 8px;
+}
+
+.error {
+  color: #c00;
+}
+
+.success {
+  color: #080;
+}
